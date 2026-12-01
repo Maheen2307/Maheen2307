@@ -52,7 +52,7 @@
 
 <p align="center">
   <!-- LYRICS_START -->
-  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=15&pause=2500&color=C084FC&center=true&vCenter=true&width=650&height=50&lines=%22You%20got%20me%2C%20I%20dream%20while%20looking%20at%20you.%22%20%E2%80%94%20Mikrokosmos;%22Live%20your%20life%20however%20you%20want%2C%20it%E2%80%99s%20yours%20anyway.%22%20%E2%80%94%20Fire;%22My%20music%20will%20embrace%20your%20pain.%22%20%E2%80%94%20Daechwita;%22Where%20there%20is%20hope%2C%20there%20is%20always%20hardship.%22%20%E2%80%94%20Sea;%22In%20my%20blue%20dreams%2C%20I%20want%20to%20hold%20you.%22%20%E2%80%94%20Blue%20Side;%22The%20best%20moment%20is%20yet%20to%20come.%22%20%E2%80%94%20Yet%20To%20Come;%22Fly%20away%2C%20I%20won%27t%20hide%20anymore.%22%20%E2%80%94%20Set%20Me%20Free%20Pt.2" alt="BTS Lyric SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=15&pause=2500&color=C084FC&center=true&vCenter=true&width=650&height=50&lines=%22It%27s%20okay%20to%20stop%2C%20there%27s%20no%20need%20to%20run%20without%20knowing%20why.%22%20%E2%80%94%20Paradise;%22I%20wish%20I%20could%20love%20myself.%22%20%E2%80%94%20Reflection;%22When%20my%20fury%20turns%20to%20flame%2C%20light%20the%20flower.%22%20%E2%80%94%20Wild%20Flower;%22Listen%20to%20your%20heart%2C%20let%20the%20rhythm%20flow.%22%20%E2%80%94%20NEURON;%22I%20want%20to%20run%20just%20a%20little%20more.%22%20%E2%80%94%20Awake;%22Don%27t%20kneel%2C%20don%27t%20cry%2C%20keep%20your%20hands%20up%20high%21%22%20%E2%80%94%20Not%20Today;%22Who%20is%20my%20heart%20waiting%20for%20in%20the%20dark%3F%22%20%E2%80%94%20Who" alt="BTS Lyric SVG" />
   <!-- LYRICS_END -->
 </p>
 
