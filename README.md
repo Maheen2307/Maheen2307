@@ -52,7 +52,7 @@
 
 <p align="center">
   <!-- LYRICS_START -->
-  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=15&pause=2500&color=C084FC&center=true&vCenter=true&width=650&height=50&lines=%22To%20lose%20your%20path%20is%20the%20way%20to%20find%20that%20path.%22%20%E2%80%94%20Lost;%22Street%20lights%20guide%20my%20steps%20toward%20the%20future.%22%20%E2%80%94%20On%20the%20street;%22Dance%20through%20the%20pain%20until%20you%20find%20joy.%22%20%E2%80%94%20Daydream;%22Who%20is%20my%20heart%20waiting%20for%20in%20the%20dark%3F%22%20%E2%80%94%20Who;%22I%20want%20to%20hold%20you%20in%20my%20arms%20and%20tell%20you%20it%27s%20okay.%22%20%E2%80%94%20Abyss;%22Whatever%20anyone%20says%2C%20I%27m%20just%20me.%22%20%E2%80%94%20IDOL;%22Love%20myself%2C%20love%20yourself.%22%20%E2%80%94%20Answer%3A%20Love%20Myself" alt="BTS Lyric SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=15&pause=2500&color=C084FC&center=true&vCenter=true&width=650&height=50&lines=%22All%20of%20these%20lights%20are%20colored%20by%20you.%22%20%E2%80%94%20My%20You;%22Your%20existence%20alone%20brings%20peace%20to%20my%20mind.%22%20%E2%80%94%20Best%20Of%20Me;%22Don%27t%20give%20up%2C%20you%20know%20you%27re%20not%20alone.%22%20%E2%80%94%20A%20Supplementary%20Story;%22You%27ve%20shown%20me%20I%20have%20reasons%20I%20should%20love%20myself.%22%20%E2%80%94%20Answer%3A%20Love%20Myself;%22Even%20if%20I%20fall%20again%2C%20I%27m%20okay.%22%20%E2%80%94%20I%27m%20Fine;%22Forever%20grateful%20for%20every%20moment%20with%20you.%22%20%E2%80%94%20FRI%28END%29S;%22You%20can%27t%20stop%20me%20loving%20myself.%22%20%E2%80%94%20IDOL" alt="BTS Lyric SVG" />
   <!-- LYRICS_END -->
 </p>
 
