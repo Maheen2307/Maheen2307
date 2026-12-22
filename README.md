@@ -52,7 +52,7 @@
 
 <p align="center">
   <!-- LYRICS_START -->
-  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=15&pause=2500&color=C084FC&center=true&vCenter=true&width=650&height=50&lines=%22Everything%20will%20be%20okay%2C%20dream%20on.%22%20%E2%80%94%20Snooze;%22Just%20dance%2C%20let%27s%20move%20to%20the%20rhythm.%22%20%E2%80%94%20Trivia%3A%20Just%20Dance;%22Pick%20your%20filter%2C%20I%20can%20be%20whatever%20you%20want.%22%20%E2%80%94%20Filter;%22Warm%20coffee%20and%20quiet%20winter%20nights%20with%20you.%22%20%E2%80%94%20Snow%20Flower;%22Burn%20the%20old%2C%20start%20a%20new%20spark.%22%20%E2%80%94%20Arson;%22Seven%20days%20a%20week%2C%20loving%20you%20right.%22%20%E2%80%94%20Seven;%22May%20your%20creation%20be%20with%20you%20until%20the%20end%20of%20your%20life.%22%20%E2%80%94%20So%20Far%20Away" alt="BTS Lyric SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=15&pause=2500&color=C084FC&center=true&vCenter=true&width=650&height=50&lines=%22I%20want%20it%2C%20in%20my%20life%2C%20the%20passion%20to%20keep%20moving.%22%20%E2%80%94%20MORE;%22My%20memory%20erased%2C%20AMYGDALA%2C%20save%20me.%22%20%E2%80%94%20AMYGDALA;%22Life%20goes%20on...%20like%20an%20echo%20in%20the%20forest.%22%20%E2%80%94%20Life%20Goes%20On;%22Hope%20is%20the%20light%20that%20leads%20us%20out%20of%20darkness.%22%20%E2%80%94%20Hope%20World;%22You%20light%20up%20my%20sky%20like%20a%20shooting%20star.%22%20%E2%80%94%20The%20Astronaut;%22Erasing%20all%20sad%20memories%2C%20hold%20each%20other%27s%20hands%20and%20smile.%22%20%E2%80%94%202%21%203%21;%22The%20desert%20became%20an%20ocean%20because%20of%20us.%22%20%E2%80%94%20Sea" alt="BTS Lyric SVG" />
   <!-- LYRICS_END -->
 </p>
 
