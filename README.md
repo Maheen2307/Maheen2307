@@ -52,7 +52,7 @@
 
 <p align="center">
   <!-- LYRICS_START -->
-  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=15&pause=2500&color=C084FC&center=true&vCenter=true&width=650&height=50&lines=%22I%20want%20it%2C%20in%20my%20life%2C%20the%20passion%20to%20keep%20moving.%22%20%E2%80%94%20MORE;%22My%20memory%20erased%2C%20AMYGDALA%2C%20save%20me.%22%20%E2%80%94%20AMYGDALA;%22Life%20goes%20on...%20like%20an%20echo%20in%20the%20forest.%22%20%E2%80%94%20Life%20Goes%20On;%22Hope%20is%20the%20light%20that%20leads%20us%20out%20of%20darkness.%22%20%E2%80%94%20Hope%20World;%22You%20light%20up%20my%20sky%20like%20a%20shooting%20star.%22%20%E2%80%94%20The%20Astronaut;%22Erasing%20all%20sad%20memories%2C%20hold%20each%20other%27s%20hands%20and%20smile.%22%20%E2%80%94%202%21%203%21;%22The%20desert%20became%20an%20ocean%20because%20of%20us.%22%20%E2%80%94%20Sea" alt="BTS Lyric SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=15&pause=2500&color=C084FC&center=true&vCenter=true&width=650&height=50&lines=%22I%20see%20a%20smiling%20child%2C%20holding%20out%20a%20hand.%22%20%E2%80%94%20Inner%20Child;%22Shine%2C%20dream%2C%20smile.%20Light%20up%20the%20night.%22%20%E2%80%94%20Mikrokosmos;%22I%20still%20wonder%2C%20wonder%20beautiful%20story.%22%20%E2%80%94%20Scenery;%22Life%20is%20a%20continuous%20balance%20of%20light%20and%20dark.%22%20%E2%80%94%20People%20Pt.2;%22Hold%20on%20tight%2C%20bright%20days%20are%20coming.%22%20%E2%80%94%20Running%20Wild;%22The%20best%20moment%20is%20yet%20to%20come.%22%20%E2%80%94%20Yet%20To%20Come;%22Even%20if%20I%20fall%20again%2C%20I%27m%20okay.%22%20%E2%80%94%20I%27m%20Fine" alt="BTS Lyric SVG" />
   <!-- LYRICS_END -->
 </p>
 
