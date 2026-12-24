@@ -52,7 +52,7 @@
 
 <p align="center">
   <!-- LYRICS_START -->
-  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=15&pause=2500&color=C084FC&center=true&vCenter=true&width=650&height=50&lines=%22I%20see%20a%20smiling%20child%2C%20holding%20out%20a%20hand.%22%20%E2%80%94%20Inner%20Child;%22Shine%2C%20dream%2C%20smile.%20Light%20up%20the%20night.%22%20%E2%80%94%20Mikrokosmos;%22I%20still%20wonder%2C%20wonder%20beautiful%20story.%22%20%E2%80%94%20Scenery;%22Life%20is%20a%20continuous%20balance%20of%20light%20and%20dark.%22%20%E2%80%94%20People%20Pt.2;%22Hold%20on%20tight%2C%20bright%20days%20are%20coming.%22%20%E2%80%94%20Running%20Wild;%22The%20best%20moment%20is%20yet%20to%20come.%22%20%E2%80%94%20Yet%20To%20Come;%22Even%20if%20I%20fall%20again%2C%20I%27m%20okay.%22%20%E2%80%94%20I%27m%20Fine" alt="BTS Lyric SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=15&pause=2500&color=C084FC&center=true&vCenter=true&width=650&height=50&lines=%22Forever%20grateful%20for%20every%20moment%20with%20you.%22%20%E2%80%94%20FRI%28END%29S;%22Keep%20believing%20in%20the%20magic%20inside%20you.%22%20%E2%80%94%20Magic%20Shop;%22Even%20if%20I%20fall%20again%2C%20I%27m%20okay.%22%20%E2%80%94%20I%27m%20Fine;%22I%27m%20full%20of%20love%2C%20so%20I%27ll%20give%20it%20all%20to%20you.%22%20%E2%80%94%20Heartbeat;%22The%20best%20moment%20is%20yet%20to%20come.%22%20%E2%80%94%20Yet%20To%20Come;%22Don%27t%20kneel%2C%20don%27t%20cry%2C%20keep%20your%20hands%20up%20high%21%22%20%E2%80%94%20Not%20Today;%22I%27m%20gonna%20take%20my%20time%2C%20step%20into%20the%20light.%22%20%E2%80%94%20Set%20Me%20Free%20Pt.2" alt="BTS Lyric SVG" />
   <!-- LYRICS_END -->
 </p>
 
