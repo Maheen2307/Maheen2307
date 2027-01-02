@@ -52,7 +52,7 @@
 
 <p align="center">
   <!-- LYRICS_START -->
-  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=15&pause=2500&color=C084FC&center=true&vCenter=true&width=650&height=50&lines=%22Keep%20believing%20in%20the%20magic%20inside%20you.%22%20%E2%80%94%20Magic%20Shop;%22I%20want%20to%20shine%20for%20you%20like%20the%20moon%20in%20the%20night%20sky.%22%20%E2%80%94%20Moon;%22I%20wish%20I%20could%20love%20myself.%22%20%E2%80%94%20Reflection;%22We%20were%20born%20to%20be%20real%2C%20not%20to%20be%20perfect.%22%20%E2%80%94%20The%20Truth%20Untold;%22Your%20smile%20is%20my%20favorite%20memory.%22%20%E2%80%94%20Tonight;%22Everything%20will%20be%20okay%2C%20dream%20on.%22%20%E2%80%94%20Snooze;%22The%20desert%20became%20an%20ocean%20because%20of%20us.%22%20%E2%80%94%20Sea" alt="BTS Lyric SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=600&size=15&pause=2500&color=C084FC&center=true&vCenter=true&width=650&height=50&lines=%22Moonchild%2C%20don%27t%20cry.%20When%20moon%20rise%2C%20it%27s%20your%20time.%22%20%E2%80%94%20Moonchild;%22I%20wish%20you%20could%20love%20me%20again.%22%20%E2%80%94%20Love%20Me%20Again;%22Keep%20walking%20forward%2C%20even%20in%20the%20dark.%22%20%E2%80%94%20Promise;%22We%20gonna%20touch%20the%20sky%2C%20before%20the%20day%20we%20die.%22%20%E2%80%94%20Yet%20To%20Come;%22Even%20if%20I%20fall%20again%2C%20I%27m%20okay.%22%20%E2%80%94%20I%27m%20Fine;%22She%20looks%20like%20a%20blue%20parrot%2C%20would%20you%20come%20fly%20to%20me%3F%22%20%E2%80%94%20Winter%20Bear;%22Spread%20your%20wings%20and%20fly%20high%20toward%20the%20sky.%22%20%E2%80%94%20Wings" alt="BTS Lyric SVG" />
   <!-- LYRICS_END -->
 </p>
 
